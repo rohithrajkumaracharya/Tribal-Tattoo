@@ -35,28 +35,28 @@ const DELAY_CLASSES_TATTOO = [
 const RENDERED_ACCESSORIES: AccessoryAsset[] = [
   {
     id: 'coil',
-    src: '/src/assets/images/intro_coil_machine_1798691495426.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_coil_machine_1798691495426.jpg',
     alt: 'Studio-rendered classic cast-iron and copper coil tattoo machine',
     className:
       'top-[3%] left-[0%] sm:top-[5%] sm:left-[2%] lg:left-[4%] w-36 sm:w-52 md:w-64 lg:w-72 tool-drift-a',
   },
   {
     id: 'rotary',
-    src: '/src/assets/images/intro_rotary_pen_1798691495335.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_rotary_pen_1798691495335.jpg',
     alt: 'Studio-rendered matte-black and aged-brass rotary tattoo pen machine',
     className:
       'top-[5%] right-[0%] sm:top-[6%] sm:right-[2%] lg:right-[3%] w-36 sm:w-52 md:w-64 lg:w-72 tool-drift-b',
   },
   {
     id: 'cups',
-    src: '/src/assets/images/intro_ink_cups_1798691497142.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_ink_cups_1798691497142.jpg',
     alt: 'Studio-rendered black, crimson, and gold tattoo pigment ink cups',
     className:
       'hidden md:block top-[42%] left-[1%] lg:left-[3%] w-40 lg:w-52 tool-drift-mid-l',
   },
   {
     id: 'spray',
-    src: '/src/assets/images/intro_spray_bottle_1798691497291.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_spray_bottle_1798691497291.jpg',
     alt: 'Studio-rendered matte-black skin-prep trigger spray bottle emitting fine golden mist',
     className:
       'hidden md:block top-[37%] right-[1%] lg:right-[2.5%] w-36 lg:w-48 tool-drift-mid-r',
@@ -64,14 +64,14 @@ const RENDERED_ACCESSORIES: AccessoryAsset[] = [
   },
   {
     id: 'bottle',
-    src: '/src/assets/images/intro_ink_bottle_1798691496564.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_ink_bottle_1798691496564.jpg',
     alt: 'Studio-rendered matte-black tattoo pigment bottle with crimson ink drop',
     className:
       'bottom-[10%] left-[1%] sm:bottom-[8%] sm:left-[6%] lg:left-[9%] w-28 sm:w-36 md:w-44 lg:w-52 tool-drift-c',
   },
   {
     id: 'cartridges',
-    src: '/src/assets/images/intro_needle_cartridges_1798691496911.jpg',
+    src: '/Tribal-Tattoo/src/assets/images/intro_needle_cartridges_1798691496911.jpg',
     alt: 'Studio-rendered fan of three sterile smoked-glass tattoo needle cartridges',
     className:
       'bottom-[11%] right-[1%] sm:bottom-[8%] sm:right-[5%] lg:right-[8%] w-32 sm:w-44 md:w-52 lg:w-60 tool-drift-d',
