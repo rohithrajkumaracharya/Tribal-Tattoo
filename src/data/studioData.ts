@@ -110,12 +110,12 @@ export const STUDIO_INFO = {
 
 // Exact paths generated via generate_image in this session
 export const STUDIO_IMAGES = {
-  blackwork: '/src/assets/images/style_blackwork_tattoo_1798682697100.jpg',
-  fineline: '/src/assets/images/style_fineline_tattoo_1798682697081.jpg',
-  realism: '/src/assets/images/style_realism_tattoo_1798682697678.jpg',
-  japanese: '/src/assets/images/style_japanese_tattoo_1798682698004.jpg',
-  lettering: '/src/assets/images/style_lettering_tattoo_1798682697360.jpg',
-  atelier: '/src/assets/images/healed_atelier_work_1798682697545.jpg',
+  blackwork: '/Tribal-Tattoo/src/assets/images/style_blackwork_tattoo_1798682697100.jpg',
+  fineline: '/Tribal-Tattoo/src/assets/images/style_fineline_tattoo_1798682697081.jpg',
+  realism: '/Tribal-Tattoo/src/assets/images/style_realism_tattoo_1798682697678.jpg',
+  japanese: '/Tribal-Tattoo/src/assets/images/style_japanese_tattoo_1798682698004.jpg',
+  lettering: '/Tribal-Tattoo/src/assets/images/style_lettering_tattoo_1798682697360.jpg',
+  atelier: '/Tribal-Tattoo/src/assets/images/healed_atelier_work_1798682697545.jpg',
 } as const;
 
 export const TATTOO_STYLES: TattooStyle[] = [
