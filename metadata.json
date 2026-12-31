@@ -1,0 +1,6 @@
+{
+  "name": "INK HUB Mysore — Custom Tattoo Atelier",
+  "description": "Underground custom tattoo studio in Mysore specializing in blackwork, fine line, realism, Japanese, and custom lettering with an interactive 3D Ink Lab and online booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
